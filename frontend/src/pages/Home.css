@@ -1,0 +1,112 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    position: relative;
+    overflow: hidden;
+    color: #333;
+}
+
+.background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* NUEVA IMAGEN DE FONDO */
+    background-image: url('https://png.pngtree.com/thumb_back/fw800/background/20230612/pngtree-barbershop-with-chairs-in-traditional-styles-and-mirrors-in-front-image_2906285.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.4); /* Oscurecer ligeramente */
+    z-index: 1;
+}
+
+.home-content-wrapper {
+    z-index: 2;
+    flex-grow: 1;
+    padding: 20px 50px;
+}
+
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.logo-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #ffc107;
+    object-fit: cover;
+}
+
+.logout-button {
+    background-color: #ffc107;
+    color: black;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    background-color: #e0a800;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    padding-top: 50px;
+}
+
+.welcome-title {
+    font-size: 3em;
+    margin-bottom: 50px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.dashboard-cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.dashboard-card {
+    background-color: #fff;
+    color: #333;
+    width: 150px;
+    height: 150px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.card-icon {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.card-name {
+    font-size: 1.2em;
+    text-align: center;
+}
